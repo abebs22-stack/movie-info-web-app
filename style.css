@@ -1,0 +1,110 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image:url("./images/cinimabackground.jpg");
+    background-size: cover;
+    background-position: center;
+}
+#mainContainer{
+    width: 100%;
+    max-width: 1315px;
+    margin: 0px auto;
+    border: 10px solid black;
+    border-radius: 20px;
+    box-shadow: 38px 63px 20px #000000;
+    margin-top: 5%;
+    background-color: rgb(125, 97, 151);
+    background-image: url(./images/dume_back.webp);
+    background-size: cover;
+    background-position-y: -183px;
+    
+
+}
+#logo{
+    position: relative;
+    top: 4px;
+    width: 135px;
+    height: 90px;
+}
+.start{
+    position: relative;
+    left: 22px;
+    top: -33px;
+    font-size: 30px;
+    font-style: italic;
+    
+}
+#input{
+    position: relative;
+    left: 60px;
+    top: -36px;
+    height: 29px;
+    width: 218px;
+    padding: 0 0 0 20px;
+    box-shadow: 15px 13px 13px #000000;
+    }
+#button{
+    position: relative;
+    left: 85px;
+    top: -36px;
+    padding: 5px 30px;
+    box-shadow: 15px 13px 13px #000000;
+}
+/* the loader is there just not visible now */
+#loader{
+    display:none;
+    position: relative;
+    left: 146px;
+    top: -18px;
+    width: 47px;
+    height: 45px;
+    border-radius: 20px;
+    box-shadow: 14px 8px 13px #000000;
+
+}
+#error{
+    position: relative;
+    left: 146px;
+    top: -26px;
+}
+/* it is there just not visible */
+#empty{
+    
+    /* api call poster insert here remember */
+
+    background-image: url(""); 
+    background-size: cover;
+    border: 5px solid rgb(74, 2, 2);
+    height: 650px;
+    margin: 0 auto;
+    width: 90%;
+}
+/* chag display to inline- block */
+#infomore{
+    position: relative;
+    display: none;
+    background-color:rgb(135, 206, 235);
+    border: 5px solid rgb(93, 4, 4);
+    width: 601px;
+    height: auto;
+    margin: 1px 1px 64px 75px;
+    top: -55px;;
+    box-shadow: 28px 34px 31px #000000;
+
+}
+#infomore h3{
+    padding: 0 0 0 28px ;
+}
+/* it is there just not visible , make sure to chag it to inline-block*/
+#miniposter img{
+    display: inline-block;
+    border: 5px solid rgb(109, 4, 4);
+    width: 332px;
+    height: 492px;
+    margin: 72px 0 0 109px;
+    box-shadow: 19px 30px 20px #000000;
+
+}
